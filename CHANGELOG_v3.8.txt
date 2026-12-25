@@ -1,0 +1,9 @@
+KETABCHA PRO v3.8 — Employee workflows
+
+Base: existing v3.9 Reports package (itself based on v3.7).
+Added employee registration and employee workflow forms: salary, receipt, payment, balance transfer, opening balance, discount.
+Added employee lists and printable/searchable CSV reports, including employee statement and commission report views.
+Preserved existing reports menu, report pages, visual styles, side-menu layout, and offline IndexedDB storage.
+Service-worker cache key updated to force refresh.
+
+Important: The prior claimed v3.8 source archive was not present. This archive reconstructs the employee additions from the documented scope on top of the available v3.9 Reports archive. Syntax validation passed; browser end-to-end testing was not performed.

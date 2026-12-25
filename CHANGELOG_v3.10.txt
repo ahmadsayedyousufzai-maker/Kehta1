@@ -1,0 +1,7 @@
+KETABCHA PRO v3.10 — Global Search Test
+- Added a search field to the existing public dashboard.
+- Searches records across the app's IndexedDB stores (entries, ledger, warehouses, settings, users and audit).
+- Password/hash/token/secret fields are excluded from searchable text.
+- Edit action is available for entries, ledger, warehouses and settings records from the search results.
+- Existing menu structure and existing page design were not intentionally changed; search styling is additive.
+- Test build; use a copy/backup of your data before testing.

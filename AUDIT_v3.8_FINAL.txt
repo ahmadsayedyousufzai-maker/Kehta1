@@ -1,0 +1,23 @@
+KETABCHA PRO v3.8 - Connectivity and Calculation Audit
+
+Scope
+- Preserved the existing visual stylesheet, module list, home-module list, and side-menu definitions.
+- No menu item was added or removed.
+- JavaScript syntax validation passed with Node.js --check.
+
+Corrections applied
+1. Supplier receipts and customer payments now use the same payment transaction path as the other payment forms.
+2. Transaction records now save canonical party identifiers, party names, party types, document numbers, and dates for cross-module matching.
+3. Legacy sales bills now save canonical customer linkage fields; their receipt entries also retain customer linkage.
+4. Existing legacy sales records are still recognized by customerId when calculating customer balances and showing customer ledgers.
+5. Initial customer and supplier balances are included in the shared balance calculation, with debit/credit direction handled by party type.
+6. Party centers and party reports now use the shared balance logic.
+7. Inventory calculations now read item master fields from the saved data object, including item name, warehouse, unit, opening quantity, minimum quantity, barcode, and tariff.
+8. The legacy sales item selector now uses the item's configured selling rate.
+9. Journal coverage now includes supplier/customer payments, returns, expense payments, external income, debtor transactions, stock opening/transfers, and party transfers; purchase/expense cash outflow uses the actually paid amount rather than the full bill total.
+
+Validation notes
+- The archive integrity check passed.
+- Static JavaScript syntax check passed.
+- CSS and menu definitions were compared against the uploaded trial archive and are unchanged.
+- A live transaction test requires the user's own local IndexedDB data and cannot be completed from the ZIP alone. Existing data has not been cleared or migrated.

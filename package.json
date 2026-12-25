@@ -1,0 +1,8 @@
+{
+  "name": "kehate-pro-v3-13-account-recovery",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@netlify/blobs": "^8.1.0"
+  }
+}

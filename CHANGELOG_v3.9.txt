@@ -1,0 +1,7 @@
+KETABCHA PRO v3.9 — Reports
+
+- Added the Reports menu workflows shown in the supplied screenshot.
+- Added date-range filtering using the Afghanistan calendar picker, text search, party-type filtering, print, and CSV export.
+- Added reports for receivables, payables, opening balances, party balances, ledger, detailed ledger, branch balances/statements, transfers, bills, money documents, expenses, cash flow, trial balance, company overview, balance sheet, profit, detailed profit, and inventory value.
+- Existing design, colors, typography, menu layout, offline IndexedDB storage, and previous v3.7 workflows were preserved.
+- Some financial summaries are explicitly marked as estimates where the existing database does not contain double-entry accounting or complete cost data.
