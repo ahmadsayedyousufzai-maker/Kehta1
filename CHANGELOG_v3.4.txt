@@ -1,0 +1,53 @@
+KETABCHA PRO v3.4 – Customer & Supplier Workflow Update
+
+Base: KETABCHA_PRO_v3.3_Company_Owner_Trial(1).zip
+
+Preserved:
+- Existing visual design, RTL layout, colors, typography and menu structure.
+- Existing company and owner/partner master-data sections.
+- Existing local IndexedDB/offline architecture and existing records schema.
+- Existing documents/backup menu and Afghan calendar support (Hamal through Hoot).
+- Existing quick-menu structure and existing menu entries.
+
+Added/connected in this update:
+- Customer and supplier centers with search, edit, balance overview and ledger access.
+- Supplier purchase order, purchase bill and purchase return forms.
+- Supplier payment and receipt forms separated by party type.
+- Customer payment/receipt forms separated by party type.
+- Party transfer form and transfer detail list.
+- Party payment/receipt detail list and ledger/report view.
+- Opening-balance and discount master forms for customers and suppliers.
+- Sale-return workflow route and stock movement sign handling.
+
+Notes:
+- Purchase orders are recorded separately and do not post stock; purchase bills increase stock; purchase returns decrease stock.
+- Sale returns are routed through the transaction form and add stock back.
+- This is an offline trial build. Validate the workflows with test records before using it for live accounting.
+
+
+KETABCHA PRO v3.5 – Account Menu Workflow (working update)
+Base: v3.4 Customer & Supplier build
+
+Preserved:
+- Existing design, colors, typography, RTL layout, all previous menus and their entries.
+- Existing IndexedDB database/store and offline-first architecture.
+- Existing customer, supplier, company, master-data, documents and backup workflows.
+
+Account menu work:
+- Account registration and account list with edit/delete, account type, currency, bank details, opening balance and responsible person.
+- Debtor account registration and management.
+- Debtor opening balance, receipt and payment forms.
+- Expense invoice remains on the existing expense workflow; a separate expense-payment form is added.
+- External income form.
+- Foreign-exchange transaction form with source/destination accounts, amount and exchange rate.
+- Account-transfer details, cash-capital report and account ledger views.
+- Afghan date picker retained for all new transaction forms.
+- Service-worker cache version updated so the offline build can receive this update.
+
+No trial package is being sent at this stage, per the user's instruction. The working update is retained for further validation before the user requests a trial build.
+
+
+نسخه کاری 3.6 - تکمیل حواله نمایندگی
+- افزودن فرم ثبت حواله بین دو نمایندگی با شماره، تاریخ، مبلغ، واحد پولی، حساب، روش انتقال، مسئولین و وضعیت.
+- افزودن لست حواله‌های آمده و ارسال‌شده با جستجو، ویرایش، حذف و چاپ.
+- حفظ ساختار و ظاهر قبلی؛ داده‌ها در پایگاه‌داده محلی مرورگر ذخیره می‌شوند.

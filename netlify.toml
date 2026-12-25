@@ -1,0 +1,8 @@
+# Static app with no build step: the files at the repository root are the site.
+# npm dependencies (package.json) are only used by the function.
+[build]
+  publish = "."
+  functions = "netlify/functions"
+
+[functions]
+  node_bundler = "esbuild"

@@ -1,0 +1,6 @@
+KETABCHA PRO v3.11 - Offline release
+- Preserved existing app layout, modules, menus, and global database search.
+- Added offline signed license activation, one installation per license, and 365-day default issue workflow.
+- Added PWA app icons and iOS home-screen icon metadata.
+- Updated service worker cache to v3.11.
+- Online licensing and cloud synchronization are intentionally not included in this release.
